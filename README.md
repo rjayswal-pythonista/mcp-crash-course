@@ -1,74 +1,146 @@
-# MCP Crash Course 🚀
-![MCP Tool Call Demo](/static/mcp-tool-call.gif)
+# MCP Crash Course — Model Context Protocol 🚀
 
+> **A hands-on, project-based repository for mastering the Model Context Protocol (MCP) — from fundamentals to advanced integrations**
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/EdenMarco177?style=social)](https://twitter.com/EdenMarco177)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
+[![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-Latest-8B5CF6?style=flat-square)](https://modelcontextprotocol.io)
+[![FastMCP](https://img.shields.io/badge/FastMCP-2.0-FF6B6B?style=flat-square)](https://github.com/jlowin/fastmcp)
 
-[![udemy](https://img.shields.io/badge/MCP%20Udemy%20Course%20Coupon%20%2412.99-brightgreen)](https://www.udemy.com/course/model-context-protocol/?couponCode=APRIL-2026)
+---
 
-Welcome to the MCP Crash Course! This repository is designed to teach you the fundamentals and advanced concepts of the Model Context Protocol (MCP) in a hands-on way.
+## 🧠 About This Repository
 
-## What is MCP? 💡
+This repository provides a complete, hands-on exploration of the **Model Context Protocol (MCP)** — the open standard that connects AI agents and LLM applications to external tools, APIs, and data sources.
 
-The Model Context Protocol (MCP) helps connect AI-agentic applications powered by Large Language Models (LLMs) to external tools and data sources, enabling more capable and context-aware AI systems.
+Each `project/*` branch covers a specific MCP concept or integration pattern. Commits within each branch are ordered chronologically — follow them one by one to build up your understanding from the ground up.
 
-## How it Works 🤔
+---
 
-This repository uses a unique branch-based structure for learning:
+## 💡 What is MCP?
 
-1.  **Each `project/*` branch covers a specific MCP feature or concept.**
-2.  **Within each branch, commits are ordered chronologically.** Follow the commits one by one to learn the topic step-by-step.
+The **Model Context Protocol** is an open protocol that enables seamless integration between LLM-powered applications and external tools/data sources. It provides a standardized way to:
 
-Simply check out the branch for the topic you want to learn and walk through the commits!
+- Expose tools and resources to AI agents
+- Stream real-time data via Server-Sent Events (SSE)
+- Containerize and deploy MCP servers with Docker
+- Build reusable, composable AI tooling
 
-## Available Topics (Branches) 📚
+---
 
-Here are the topics currently available:
+## 🚀 Projects
 
-*   `project/sse`: Learn how to implement Server-Sent Events (SSE) with MCP.
-*   `project/langchain-mcp-adapters`: Explore integrating MCP with LangChain adapters.
-*   `project/docker-mcp`: Understand how to containerize your MCP applications using Docker.
-*   `project/prompts`: Learn how to implement and work with MCP Prompts, featuring FastMCP 2.0.
+| Branch | Topic | Description |
+|--------|-------|-------------|
+| `project/sse` | 📡 Server-Sent Events | Implement real-time streaming MCP servers using SSE transport |
+| `project/langchain-mcp-adapters` | 🔗 LangChain Integration | Integrate MCP tools directly into LangChain agent pipelines |
+| `project/docker-mcp` | 🐳 Docker MCP | Containerize and deploy MCP servers using Docker |
+| `project/prompts` | 💬 MCP Prompts | Implement reusable prompt templates with FastMCP 2.0 |
+| `project/resources` | 📦 MCP Resources | Expose structured data resources to LLM clients |
+| `project/fastmcp` | ⚡ FastMCP | Build MCP servers rapidly with the FastMCP framework |
 
-*More topics might be added, so keep an eye out!*
+---
 
-## Prerequisites 🛠️
+## 📚 What You'll Learn
 
-Before you start, make sure you have the following installed:
+- Core MCP architecture — servers, clients, tools, resources, prompts
+- SSE transport for real-time AI data streaming
+- Integrating MCP with LangChain and LangGraph agents
+- Containerizing MCP servers with Docker for production deployment
+- Building reusable prompt templates with FastMCP 2.0
+- Exposing structured data resources to LLM applications
 
-*   🐍 Python (version 3.10 or higher)
-*   📦 `uv` (the fast Python package installer and resolver)
-*   ✨ Cursor IDE
-*   ☁️ Claude Desktop
+---
 
-## Getting Started ▶️
+## ⚡ Quick Start
 
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/emarco177/mcp-crash-course.git
-    cd mcp-crash-course
-    ```
-2.  **Choose a topic and check out the branch:**
-    ```bash
-    # Example for the SSE topic
-    git checkout project/sse
-    ```
-3.  **Follow the commits:** Use `git log --oneline --reverse` to see the chronological list of commits for the branch. Then, use `git checkout <commit_hash>` or your Git client to step through the history and learn.
+### Prerequisites
 
-## Contributing 🤝
+- Python 3.10+
+- `uv` (fast Python package manager)
+- Claude Desktop or any MCP-compatible client
+- Docker (for `project/docker-mcp`)
 
-Contributions are welcome! If you'd like to add a new topic or improve an existing one:
+### Setup
 
-1.  Fork the repository.
-2.  Create a new branch for your feature following the naming convention: `project/your-mcp-feature-name`.
-3.  Make your changes, ensuring each commit represents a logical step in the learning process.
-4.  Open a Pull Request against the `main` branch.
+```bash
+# 1. Clone the repository
+git clone https://github.com/rjayswal-pythonista/mcp-crash-course
+cd mcp-crash-course
 
-## License 📄
+# 2. Checkout the topic branch you want to explore
+git checkout project/sse        # for SSE transport
+git checkout project/docker-mcp # for Docker containerization
 
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+# 3. Install dependencies
+uv sync
 
-Happy learning! 🎉
+# 4. Configure environment
+cp .env.example .env
+# Add your API keys
 
+# 5. Run
+uv run python main.py
+```
 
+### Navigate Lessons
+
+```bash
+git log --oneline --reverse    # see all commits in order
+git checkout <commit_hash>     # jump to any specific lesson
+```
+
+---
+
+## 🗂️ Tech Stack
+
+| Layer | Tools |
+|-------|-------|
+| **Protocol** | Model Context Protocol (MCP) |
+| **MCP Framework** | FastMCP 2.0 |
+| **LLM Integration** | LangChain MCP Adapters |
+| **Transport** | SSE (Server-Sent Events), stdio |
+| **Containerization** | Docker |
+| **Client** | Claude Desktop, custom MCP clients |
+| **Language** | Python 3.10+ |
+
+---
+
+## 🏗️ Repository Structure
+
+```
+mcp-crash-course/
+├── main.py              # Entry point for each project branch
+├── pyproject.toml       # Dependencies (uv/pip)
+├── .env.example         # Environment variable template
+└── static/              # Static assets (demo GIFs, images)
+```
+
+Each `project/*` branch is fully self-contained.
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a branch following the naming convention: `project/your-mcp-feature`
+3. Commit changes — each commit should represent a logical learning step
+4. Open a Pull Request against `main`
+
+---
+
+## 📄 License
+
+Licensed under the [Apache License 2.0](LICENSE).
+
+---
+
+<div align="center">
+
+**Built with ❤️ by [Roshan Jayswal](https://github.com/rjayswal-pythonista)**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshan-jayswal-ab4aa382/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://roshanjayswal-github-io.vercel.app)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:roshanjayswal15@gmail.com)
+
+</div>
